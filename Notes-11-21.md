@@ -5,3 +5,6 @@ Art Assets
 
 Music
 - A blend of disco-western styles?
+
+Tutorial
+- Controls:
