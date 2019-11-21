@@ -17,3 +17,8 @@ Races of Aliens:
 * * * Increased Stealth
 * * * Chance to Auto-Loot a guard(dead or alive)
 * * * Important items and triggers highlighted
+* Feppy: Feppy’s are one of the more interesting alien species. In terms of combat they don't really offer any benefit but they often have intricate capabilities that alter how you see the world. Literally.
+* * Possible Abilities:
+* * * Puts a hat on the Player (Cool!)
+* * * Enemy Guards explode into candy on death (Sweet!)
+* * * Screen Colors tinted (Rainbows? Neat!)
