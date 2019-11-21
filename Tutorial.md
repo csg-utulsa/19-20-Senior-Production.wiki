@@ -12,3 +12,4 @@ Surroundings:
    Bright oranges, reds, browns, sandy/desert colors, greens for cacti
 Guards:
    Muted versions of the surroundings in camo
+Palette idea: https://coolors.co/ce4440-f2cb9f-f2a437-e0792a-6b6565
