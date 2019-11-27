@@ -7,7 +7,7 @@ Races of Aliens:
 * * Possible Abilities:
 * * * Increased Speed
 * * * Adds Dodge chance
-* Plumpy: Plumpys are a thick and jubilant species of alien. They are resilient to attacks and are able to provide a sort of protective shield/bulk to you.
+* Plumpy: Plumpys are a thicc and jubilant species of alien. They are resilient to attacks and are able to provide a sort of protective shield/bulk to you.
 * * Possible Abilities:
 * * * Increase Health points
 * * * Temporary Buffer after taking damage
