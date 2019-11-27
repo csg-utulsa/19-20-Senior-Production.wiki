@@ -1,15 +1,17 @@
 Base Classes
 1. Bullet *done*
-   -speed
-   -damage (passed on from weapon)
-   -range
+   - speed
+   - damage (passed on from weapon)
+   - range
+
 2. Gun *done*
-   -damage
-   -fire rate
+   - damage
+   - fire rate
+
 3. Melee
-   -Swing Speed
-   -Swing Angle
-   -Damage
+   - Swing Speed
+   - Swing Angle
+   - Damage
 
 Specific Classes (Guns)
 1. Pistol *done*
