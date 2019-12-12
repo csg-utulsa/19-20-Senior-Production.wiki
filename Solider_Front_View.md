@@ -1,1 +1,0 @@
-[Soldier](file:///C:/Users/ajk5164/Downloads/New%20Piskel.png)![Solider Front View](file:///C:/Users/ajk5164/Downloads/New%20Piskel.png)
