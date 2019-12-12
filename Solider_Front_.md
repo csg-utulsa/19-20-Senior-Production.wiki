@@ -1,0 +1,1 @@
+![Soldier_Front_View](file:///C:/Users/ajk5164/Downloads/New%20Piskel.png)
