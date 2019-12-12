@@ -3,4 +3,4 @@ Collection of SpriteSheets for characters
 Kevin Stephens:
 
 
-Guards:![Soldier Front View](file:///C:/Users/ajk5164/Downloads/New%20Piskel.png)
+Guards:![Soldier_Front_View](https://piskel-imgstore-b.appspot.com/img/612ade75-1d2a-11ea-9604-a3de987465fa.gif)
