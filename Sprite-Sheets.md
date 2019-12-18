@@ -1,5 +1,7 @@
 Collection of SpriteSheets for characters
 
+Sizes: 128x128
+
 Kevin Stephens:[Kevin Link](https://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgKCNtOixCAw/view)
 
 
