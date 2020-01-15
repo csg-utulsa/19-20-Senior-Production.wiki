@@ -1,1 +1,0 @@
-[Pixel Art in 3D](https://www.youtube.com/watch?v=WcZ3lFqpYgk)
