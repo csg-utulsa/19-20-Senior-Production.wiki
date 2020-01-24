@@ -1,5 +1,5 @@
 **Table of Contents**  
-Please Follow!:
+Please Follow:
 - [Rules for Editing](https://github.com/csg-utulsa/TheStorm/wiki/RULES-FOR-MAKING-CHANGES)
 - [Naming Scheme](https://github.com/csg-utulsa/TheStorm/wiki/Naming-Scheme)
 
